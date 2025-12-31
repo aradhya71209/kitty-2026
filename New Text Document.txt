@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Hello Kitty New Year 🎀</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <div class="kitty">
+    <div class="ear left"></div>
+    <div class="ear right"></div>
+
+    <div class="face">
+      <div class="eye left"></div>
+      <div class="eye right"></div>
+      <div class="nose"></div>
+
+      <div class="bow">
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </div>
+
+  <h1>Happy New Year 2026 🎉</h1>
+  <p>Wishing you joy, love & cute moments all year 💕
+  .i hope with or without me you should always take care of yourself very well..</p>
+
+</div>
+
+</body>
+</html>

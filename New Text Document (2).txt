@@ -1,0 +1,92 @@
+/* Basic reset */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: 'Arial', sans-serif;
+  height: 100vh;
+  background: #87CEEB; /* Sky blue */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Envelope styling */
+#envelope {
+  width: 200px;
+  height: 120px;
+  background: #fff;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  position: relative;
+  cursor: pointer;
+  transform-style: preserve-3d;
+  transition: transform 1s;
+}
+
+#envelope::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 0; 
+  height: 0;
+  border-left: 100px solid transparent;
+  border-right: 100px solid transparent;
+  border-bottom: 60px solid #fff;
+  border-bottom-color: #fff;
+  border-radius: 10px;
+}
+
+#envelope.open {
+  transform: rotateX(180deg);
+}
+
+/* Doraemon animation container */
+#doremon-box {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+#doremon-box img {
+  width: 200px;
+  animation: bounce 1s infinite alternate;
+}
+
+@keyframes bounce {
+  from { transform: translateY(0); }
+  to { transform: translateY(-20px); }
+}
+
+/* New Year Text */
+#wishes {
+  font-size: 2em;
+  color: #ff0;
+  text-shadow: 0 0 10px #fff, 0 0 20px #ff0, 0 0 30px #ff0;
+  margin-top: 20px;
+  opacity: 0;
+  transition: opacity 1s;
+}
+
+/* Falling hearts */
+.heart {
+  position: absolute;
+  width: 30px;
+  height: 30px;
+  background: red;
+  clip-path: polygon(50% 0%, 61% 15%, 75% 15%, 85% 30%, 50% 100%, 15% 30%, 25% 15%, 39% 15%);
+  animation: fall linear infinite;
+  opacity: 0.7;
+}
+
+@keyframes fall {
+  0% { transform: translateY(-50px) rotate(0deg); }
+  100% { transform: translateY(110vh) rotate(360deg); }
+}
